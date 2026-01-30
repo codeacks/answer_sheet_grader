@@ -1,0 +1,7 @@
+opencv-python
+numpy
+pytesseract
+customtkinter
+Pillow
+packaging
+streamlit
